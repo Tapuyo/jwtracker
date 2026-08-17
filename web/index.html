@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JWTracking — Admin Dashboard</title>
+<link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+</head>
+<body>
+
+<!-- ============ LOGIN ============ -->
+<div id="view-login">
+  <form class="login-card" id="login-form">
+    <h1>JWTracking Admin</h1>
+    <p class="sub">Sign in with your ministry account.</p>
+    <div id="login-error" class="error-msg hidden"></div>
+    <div class="field">
+      <label for="login-email">Email</label>
+      <input id="login-email" type="email" autocomplete="username" required />
+    </div>
+    <div class="field">
+      <label for="login-password">Password</label>
+      <input id="login-password" type="password" autocomplete="current-password" required />
+    </div>
+    <button class="btn btn-primary btn-block" type="submit" id="login-submit">Sign in</button>
+  </form>
+</div>
+
+<!-- ============ APP SHELL ============ -->
+<div id="view-app" class="hidden">
+  <aside class="sidebar">
+    <div class="brand">JWTracking<small>Admin Dashboard</small></div>
+    <nav>
+      <div class="nav-item active" data-page="overview">Overview</div>
+      <div class="nav-item" data-page="map">Territory Map</div>
+      <div class="nav-item" data-page="houses">Houses</div>
+      <div class="nav-item" data-page="statuses">Statuses</div>
+      <div class="nav-item" data-page="labels">Labels</div>
+    </nav>
+    <div class="sidebar-footer">
+      <span class="user-email" id="current-user-email"></span>
+      <button class="btn btn-secondary btn-sm" id="signout-btn">Sign out</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <h2 id="page-title">Overview</h2>
+      <button class="btn btn-secondary btn-sm" id="refresh-btn">Refresh</button>
+    </div>
+
+    <div class="content">
+
+      <!-- Overview -->
+      <section class="page active" id="page-overview">
+        <div class="stat-grid" id="overview-stats"></div>
+        <div class="card">
+          <div class="card-header"><h3>Houses by status</h3></div>
+          <div id="overview-status-breakdown"></div>
+        </div>
+      </section>
+
+      <!-- Map -->
+      <section class="page" id="page-map">
+        <div id="map-legend"></div>
+        <div id="gmap"></div>
+        <p class="map-hint">Territory boundaries loaded from <code>territory/pilar-boh.kml</code>, tiles from OpenStreetMap. Click a house marker to view details, or click on the map to add a new house.</p>
+      </section>
+
+      <!-- Houses -->
+      <section class="page" id="page-houses">
+        <div class="card">
+          <div class="card-header">
+            <h3>Houses</h3>
+            <div class="toolbar">
+              <input id="houses-search" type="search" placeholder="Search name / description…" />
+              <select id="houses-status-filter"><option value="">All statuses</option></select>
+              <label style="font-size:13px;display:flex;align-items:center;gap:4px;">
+                <input type="checkbox" id="houses-show-deleted" /> Show deleted
+              </label>
+            </div>
+          </div>
+          <div id="houses-table-wrap"></div>
+        </div>
+      </section>
+
+      <!-- Statuses -->
+      <section class="page" id="page-statuses">
+        <div class="card">
+          <div class="card-header">
+            <h3>Statuses</h3>
+            <button class="btn btn-primary btn-sm" id="add-status-btn">+ Add status</button>
+          </div>
+          <div id="statuses-table-wrap"></div>
+        </div>
+      </section>
+
+      <!-- Labels -->
+      <section class="page" id="page-labels">
+        <div class="card">
+          <div class="card-header">
+            <h3>Labels</h3>
+            <button class="btn btn-primary btn-sm" id="add-label-btn">+ Add label</button>
+          </div>
+          <div id="labels-table-wrap"></div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</div>
+
+<!-- Modal host -->
+<div id="modal-root"></div>
+
+<!-- House drawer (map marker tap -> details / edit, replaces a Leaflet popup) -->
+<div id="drawer-backdrop" class="drawer-backdrop"></div>
+<aside id="house-drawer" class="drawer">
+  <div class="drawer-header">
+    <h3 id="drawer-title">House</h3>
+    <button type="button" class="drawer-close" id="drawer-close" aria-label="Close">&times;</button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="js/config.js"></script>
+<script src="js/supabaseClient.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/data.js"></script>
+<script src="js/kml.js"></script>
+<script src="js/map.js"></script>
+<script src="js/overview.js"></script>
+<script src="js/houses.js"></script>
+<script src="js/statuses.js"></script>
+<script src="js/labels.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

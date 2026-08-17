@@ -1,0 +1,1172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Pilar - BOH</name>
+	<open>1</open>
+	<Style id="226166">
+		<IconStyle>
+			<color>ff9ba646</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff9ba646</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef9ba646</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f9ba646</color>
+		</PolyStyle>
+	</Style>
+	<Style id="226560">
+		<IconStyle>
+			<color>ffae7141</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ffae7141</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>efae7141</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7fae7141</color>
+		</PolyStyle>
+	</Style>
+	<Style id="231512">
+		<IconStyle>
+			<color>ff333cb2</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff333cb2</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef333cb2</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f333cb2</color>
+		</PolyStyle>
+	</Style>
+	<Style id="243385">
+		<IconStyle>
+			<color>ff369c6c</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff369c6c</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef369c6c</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f369c6c</color>
+		</PolyStyle>
+	</Style>
+	<Style id="244110">
+		<IconStyle>
+			<color>ffb27550</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ffb27550</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>efb27550</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7fb27550</color>
+		</PolyStyle>
+	</Style>
+	<Style id="249462">
+		<IconStyle>
+			<color>ff6f7276</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff6f7276</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef6f7276</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f6f7276</color>
+		</PolyStyle>
+	</Style>
+	<Style id="252495">
+		<IconStyle>
+			<color>ff6f7276</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff6f7276</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef6f7276</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f6f7276</color>
+		</PolyStyle>
+	</Style>
+	<Style id="253284">
+		<IconStyle>
+			<color>ff369c6c</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff369c6c</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef369c6c</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f369c6c</color>
+		</PolyStyle>
+	</Style>
+	<Style id="256419">
+		<IconStyle>
+			<color>ffc1ac00</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ffc1ac00</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>efc1ac00</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7fc1ac00</color>
+		</PolyStyle>
+	</Style>
+	<Style id="257607">
+		<IconStyle>
+			<color>ff38bae8</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff38bae8</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef38bae8</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f38bae8</color>
+		</PolyStyle>
+	</Style>
+	<Style id="261641">
+		<IconStyle>
+			<color>ffc1ac00</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ffc1ac00</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>efc1ac00</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7fc1ac00</color>
+		</PolyStyle>
+	</Style>
+	<Style id="261960">
+		<IconStyle>
+			<color>ff333cb2</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff333cb2</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef333cb2</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f333cb2</color>
+		</PolyStyle>
+	</Style>
+	<Style id="262885">
+		<IconStyle>
+			<color>ff9ba646</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff9ba646</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef9ba646</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f9ba646</color>
+		</PolyStyle>
+	</Style>
+	<Style id="266994">
+		<IconStyle>
+			<color>ff38bae8</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff38bae8</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef38bae8</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f38bae8</color>
+		</PolyStyle>
+	</Style>
+	<Style id="273613">
+		<IconStyle>
+			<color>ffb27550</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ffb27550</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>efb27550</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7fb27550</color>
+		</PolyStyle>
+	</Style>
+	<Style id="276412">
+		<IconStyle>
+			<color>ffb27550</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ffb27550</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>efb27550</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7fb27550</color>
+		</PolyStyle>
+	</Style>
+	<Style id="279910">
+		<IconStyle>
+			<color>ffae7141</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ffae7141</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>efae7141</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7fae7141</color>
+		</PolyStyle>
+	</Style>
+	<Style id="281585">
+		<IconStyle>
+			<color>ff333cb2</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff333cb2</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef333cb2</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f333cb2</color>
+		</PolyStyle>
+	</Style>
+	<Style id="282942">
+		<IconStyle>
+			<color>ffae7141</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ffae7141</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>efae7141</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7fae7141</color>
+		</PolyStyle>
+	</Style>
+	<Style id="286686">
+		<IconStyle>
+			<color>ff38bae8</color>
+			<scale>1.5</scale>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff38bae8</color>
+			<scale>1.5</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h1><b>$[name]</b></h1><br/>
+         <b>Language</b> $[Language]<br/><br/>
+         <b>Type</b> $[Type]<br/><br/>
+         $[formattedDate]<br/>
+         <h2><b>Boundaries</b></h2>         Not entered<br/>]]></text>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ef38bae8</color>
+			<width>5</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f38bae8</color>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Placemark>
+		<name>Bagumbayan</name>
+		<styleUrl>#231512</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3514099121094,9.831089973449766,0 124.3566665649415,9.850569725036621,0 124.371467590332,9.860500335693471,0 124.357681274414,9.867280006408746,0 124.3545532226564,9.864609718322813,0 124.3381729125978,9.850700378418081,0 124.332962036133,9.845749855041614,0 124.3514099121094,9.831089973449766,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Estaca</name>
+		<styleUrl>#257607</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3381729125978,9.850700378418084,0 124.3545532226564,9.864609718322811,0 124.3252334594727,9.889969825744689,0 124.3241806030276,9.883339881897088,0 124.3106765747071,9.873379707336428,0 124.3074493408204,9.869529724121152,0 124.3076400756837,9.868670463562067,0 124.3083267211914,9.869029998779354,0 124.3088684082031,9.869589805602971,0 124.3093490600587,9.869839668273984,0 124.3101272583009,9.869919776916564,0 124.3109130859375,9.869250297546502,0 124.3110427856446,9.868499755859371,0 124.3109817504883,9.867779731750604,0 124.3109664916992,9.866439819335941,0 124.3109283447266,9.865659713745172,0 124.3113098144531,9.864879608154355,0 124.3118972778321,9.86485004425055,0 124.312957763672,9.865409851074164,0 124.3137207031251,9.865099906921332,0 124.3140869140626,9.864970207214357,0 124.31494140625,9.864999771118226,0 124.3157119750976,9.865539550781307,0 124.316276550293,9.86590003967285,0 124.3167724609376,9.866009712219295,0 124.3177337646486,9.865139961242793,0 124.3177490234376,9.864520072937129,0 124.3170394897461,9.863269805908201,0 124.3163223266602,9.862520217895565,0 124.3152770996095,9.861599922180172,0 124.3146591186525,9.86110973358149,0 124.3141403198243,9.860569953918402,0 124.3138732910156,9.859310150146539,0 124.3146591186525,9.8581800460816,0 124.3155670166016,9.857899665832461,0 124.3159637451172,9.857419967651364,0 124.3160324096681,9.856599807739313,0 124.3157577514648,9.856129646301326,0 124.315299987793,9.855569839477544,0 124.3152236938479,9.855420112609806,0 124.3155670166016,9.854860305786193,0 124.3155822753906,9.854399681091309,0 124.3154830932618,9.853619575500547,0 124.3152236938479,9.853159904479986,0 124.3147888183594,9.852649688720762,0 124.3153076171875,9.85225963592535,0 124.3156967163086,9.851989746093809,0 124.3161773681643,9.852100372314514,0 124.3172607421875,9.852669715881294,0 124.318359375,9.852700233459471,0 124.3198928833008,9.852569580078182,0 124.3211135864258,9.85258960723877,0 124.3221511840821,9.852919578552301,0 124.322479248047,9.853059768676701,0 124.3228683471681,9.853819847106937,0 124.3228836059572,9.854269981384336,0 124.3232269287112,9.855270385742301,0 124.3233337402344,9.855879783630373,0 124.3235702514648,9.856960296630859,0 124.3239364624023,9.85708045959467,0 124.3245925903321,9.857749938964959,0 124.3249969482423,9.858229637146053,0 124.3257064819338,9.858839988708555,0 124.3266677856448,9.859350204467827,0 124.327766418457,9.85925960540783,0 124.3286209106446,9.859290122985783,0 124.3298263549805,9.859439849853517,0 124.3312530517579,9.859390258789119,0 124.3381729125978,9.850700378418084,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Buenasuerte</name>
+		<styleUrl>#244110</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.371467590332,9.860500335693471,0 124.3768234252932,9.864890098571779,0 124.3759384155275,9.866909980773922,0 124.375328063965,9.869230270385742,0 124.3746337890625,9.87045955657965,0 124.3735427856446,9.870849609375057,0 124.3731689453125,9.871620178222711,0 124.373260498047,9.872719764709473,0 124.3730621337892,9.873399734497129,0 124.3726806640626,9.874400138855089,0 124.3724594116212,9.875619888305662,0 124.3710708618164,9.876409530639764,0 124.3701934814454,9.877269744873105,0 124.3691635131836,9.877670288085934,0 124.3677673339843,9.87806987762446,0 124.3669967651367,9.87835025787359,0 124.3661880493165,9.879059791564998,0 124.3655929565431,9.879300117492676,0 124.3656768798828,9.879819869995229,0 124.3650436401369,9.880140304565487,0 124.3645935058594,9.880709648132436,0 124.3639831542968,9.881119728088375,0 124.3642501831056,9.88212966918945,0 124.3643264770508,9.882869720458928,0 124.3647766113281,9.883549690246635,0 124.3642501831056,9.883930206298885,0 124.3635330200196,9.884240150451722,0 124.3629302978517,9.884530067443846,0 124.3619003295898,9.88391017913818,0 124.360969543457,9.884840011596674,0 124.3601684570312,9.884559631347653,0 124.3596496582032,9.88496017456049,0 124.3588333129883,9.884920120239199,0 124.358741760254,9.885499954223576,0 124.3577728271486,9.88611984252924,0 124.3581008911133,9.88691997528076,0 124.3579330444336,9.887459754943901,0 124.3579330444336,9.8880500793457,0 124.3572769165039,9.888620376586967,0 124.3565368652344,9.888879776001092,0 124.3560791015626,9.889639854431149,0 124.3553619384766,9.889419555664176,0 124.3544235229492,9.890080451965389,0 124.3538665771484,9.890910148620604,0 124.3528671264649,9.891440391540582,0 124.3522872924806,9.892419815063473,0 124.3518600463868,9.89266967773449,0 124.3513870239258,9.892519950866815,0 124.3507537841798,9.892789840698358,0 124.350212097168,9.892900466919063,0 124.3498229980469,9.892390251159611,0 124.3494567871094,9.8926296234132,0 124.3492431640626,9.891960144042967,0 124.348503112793,9.891530036926268,0 124.347869873047,9.890939712524467,0 124.3474197387695,9.891189575195309,0 124.3467407226564,9.891699790954702,0 124.3457412719729,9.892049789428825,0 124.3449401855469,9.8926296234132,0 124.344093322754,9.893079757690428,0 124.3433990478516,9.893460273742729,0 124.3434829711915,9.89455986022943,0 124.3430633544924,9.895050048828129,0 124.3424072265625,9.894619941711483,0 124.3418884277344,9.894100189209102,0 124.3411331176758,9.894289970397894,0 124.3407669067383,9.89354991912842,0 124.3398818969728,9.89344024658214,0 124.3394165039063,9.892809867858883,0 124.3397903442383,9.892100334167536,0 124.3392333984375,9.891650199890137,0 124.3389129638673,9.891969680786074,0 124.3384017944336,9.892470359802187,0 124.3377075195313,9.892479896545519,0 124.3369979858399,9.892600059509334,0 124.3360290527345,9.893019676208608,0 124.3355636596679,9.893489837646538,0 124.3349227905274,9.894709587097164,0 124.334213256836,9.894619941711484,0 124.3337020874023,9.89527034759527,0 124.3329162597656,9.89439010620123,0 124.3318481445313,9.894450187683214,0 124.330810546875,9.894949913024842,0 124.3302230834961,9.895700454711974,0 124.3301010131838,9.896309852600213,0 124.3300933837893,9.89706993103027,0 124.3300399780274,9.897760391235352,0 124.3294067382814,9.897430419921987,0 124.3288803100586,9.897480010986383,0 124.3293533325196,9.898590087890739,0 124.3290863037109,9.89898967742926,0 124.3284606933594,9.898880004882866,0 124.3284606933594,9.899499893188532,0 124.3289337158203,9.900179862976186,0 124.3288803100586,9.900930404663141,0 124.3281326293945,9.901289939880371,0 124.3284683227539,9.90188026428234,0 124.3294982910156,9.901929855346735,0 124.330207824707,9.902090072631889,0 124.3304977416993,9.902609825134276,0 124.3307723999023,9.902839660644528,0 124.3307037353517,9.903369903564512,0 124.3298721313477,9.903809547424313,0 124.3291397094729,9.904170036316026,0 124.3288421630859,9.904350280761719,0 124.3284912109375,9.903849601745605,0 124.3280029296877,9.904410362243709,0 124.3284683227539,9.905719757080195,0 124.328826904297,9.905710220336859,0 124.3289794921876,9.905619621276909,0 124.3290863037109,9.905890464782715,0 124.3290863037109,9.906450271606561,0 124.3288726806641,9.906860351562496,0 124.3279037475586,9.907600402832028,0 124.3252334594727,9.889969825744686,0 124.3545532226564,9.864609718322811,0 124.357681274414,9.867280006408746,0 124.371467590332,9.860500335693471,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>San Isidro</name>
+		<styleUrl>#282942</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3724594116212,9.875619888305664,0 124.3728866577149,9.876939773559572,0 124.3727111816406,9.877799987793081,0 124.3783264160156,9.881560325622671,0 124.376953125,9.906900405883787,0 124.3500289916992,9.911219596862908,0 124.3299636840821,9.919830322265621,0 124.3291931152345,9.914669990539608,0 124.3279037475586,9.907600402832029,0 124.3288726806641,9.9068603515625,0 124.3290863037109,9.906450271606561,0 124.3290863037109,9.905890464782717,0 124.3289794921876,9.905619621276911,0 124.328826904297,9.905710220336859,0 124.3284683227539,9.905719757080194,0 124.3280029296877,9.904410362243706,0 124.3284912109375,9.903849601745609,0 124.3288421630859,9.904350280761719,0 124.3291397094729,9.904170036316032,0 124.3298721313477,9.903809547424322,0 124.3307037353517,9.903369903564508,0 124.3307723999023,9.902839660644529,0 124.3304977416993,9.902609825134279,0 124.330207824707,9.902090072631895,0 124.3294982910156,9.901929855346738,0 124.3284683227539,9.901880264282337,0 124.3281326293945,9.901289939880371,0 124.3288803100586,9.900930404663141,0 124.3289337158203,9.90017986297619,0 124.3284606933594,9.899499893188533,0 124.3284606933594,9.898880004882866,0 124.3290863037109,9.898989677429258,0 124.3293533325196,9.898590087890737,0 124.3288803100586,9.897480010986381,0 124.3294067382814,9.897430419921992,0 124.3300399780274,9.897760391235353,0 124.3300933837893,9.897069931030273,0 124.3301010131838,9.896309852600215,0 124.3302230834961,9.895700454711974,0 124.330810546875,9.894949913024846,0 124.3318481445313,9.894450187683216,0 124.3329162597656,9.89439010620123,0 124.3337020874023,9.895270347595273,0 124.334213256836,9.894619941711484,0 124.3349227905274,9.894709587097164,0 124.335563659668,9.893489837646541,0 124.3360290527345,9.893019676208612,0 124.3369979858399,9.892600059509338,0 124.3377075195313,9.892479896545524,0 124.3384017944336,9.892470359802189,0 124.3389129638673,9.891969680786074,0 124.3392333984375,9.891650199890137,0 124.3397903442383,9.892100334167534,0 124.3394165039063,9.892809867858883,0 124.3398818969728,9.893440246582147,0 124.3407669067383,9.89354991912842,0 124.3411331176758,9.894289970397891,0 124.3418884277344,9.8941001892091,0 124.3424072265625,9.894619941711483,0 124.3430633544924,9.895050048828129,0 124.3434829711915,9.894559860229434,0 124.3433990478516,9.893460273742731,0 124.344093322754,9.893079757690433,0 124.3449401855469,9.892629623413203,0 124.3457412719729,9.892049789428826,0 124.3467407226564,9.891699790954704,0 124.3474197387695,9.891189575195313,0 124.347869873047,9.890939712524467,0 124.348503112793,9.89153003692627,0 124.3492431640626,9.891960144042972,0 124.3494567871094,9.892629623413203,0 124.3498229980469,9.892390251159608,0 124.350212097168,9.892900466919063,0 124.3507537841798,9.892789840698358,0 124.3513870239258,9.892519950866811,0 124.3518600463868,9.892669677734494,0 124.3522872924806,9.892419815063473,0 124.3528671264649,9.891440391540586,0 124.3538665771484,9.890910148620602,0 124.3544235229492,9.890080451965391,0 124.3553619384766,9.889419555664176,0 124.3560791015626,9.889639854431151,0 124.3565368652344,9.888879776001092,0 124.3572769165039,9.888620376586973,0 124.3579330444336,9.888050079345703,0 124.3579330444336,9.887459754943904,0 124.3581008911133,9.88691997528076,0 124.3577728271486,9.886119842529245,0 124.358741760254,9.88549995422358,0 124.3588333129883,9.884920120239201,0 124.3596496582032,9.88496017456049,0 124.3601684570312,9.884559631347653,0 124.360969543457,9.884840011596681,0 124.3619003295898,9.883910179138182,0 124.3629302978517,9.884530067443846,0 124.3635330200196,9.884240150451722,0 124.3642501831056,9.883930206298885,0 124.3647766113281,9.883549690246637,0 124.3643264770508,9.882869720458928,0 124.3642501831056,9.882129669189448,0 124.3639831542968,9.881119728088377,0 124.3645935058594,9.88070964813244,0 124.3650436401369,9.880140304565488,0 124.3656768798828,9.879819869995229,0 124.3655929565431,9.879300117492679,0 124.3661880493165,9.879059791564998,0 124.3669967651367,9.87835025787359,0 124.3677673339843,9.878069877624455,0 124.3691635131836,9.877670288085936,0 124.3701934814454,9.877269744873105,0 124.3710708618164,9.876409530639766,0 124.3724594116212,9.875619888305664,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>La Suerte</name>
+		<styleUrl>#262885</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.376953125,9.906900405883791,0 124.3748779296875,9.946969985961911,0 124.3635482788087,9.954779624939022,0 124.3516464233401,9.945159912109375,0 124.3426666259765,9.937930107116806,0 124.3500289916992,9.911219596862907,0 124.376953125,9.906900405883791,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Cansungay</name>
+		<styleUrl>#253284</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3781433105469,9.832449913024902,0 124.3813781738281,9.835749626159668,0 124.3823089599609,9.838199615478629,0 124.3845672607422,9.841030120849672,0 124.3857803344727,9.842189788818473,0 124.3887634277343,9.844499588012701,0 124.3924026489258,9.84716987609864,0 124.3987579345705,9.850310325622674,0 124.3932037353515,9.854530334472775,0 124.3855590820313,9.863849639892582,0 124.385139465332,9.863860130310007,0 124.3842163085938,9.863989830017147,0 124.3835067749026,9.86373996734619,0 124.381706237793,9.863189697265623,0 124.3802490234375,9.863519668579217,0 124.3790512084961,9.86439037322998,0 124.3779067993164,9.86456966400152,0 124.3768234252932,9.864890098571779,0 124.371467590332,9.860500335693471,0 124.3566665649415,9.850569725036619,0 124.3721694946289,9.841890335083068,0 124.3710021972657,9.839010238647575,0 124.3781433105469,9.832449913024902,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Catagda-an</name>
+		<styleUrl>#252495</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3567962646487,9.828829765319941,0 124.3669662475587,9.838890075683709,0 124.3710021972657,9.839010238647575,0 124.3721694946289,9.841890335083063,0 124.3566665649415,9.850569725036621,0 124.3514099121094,9.831089973449766,0 124.3518676757814,9.831040382385311,0 124.3567962646487,9.828829765319941,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Inaghuban</name>
+		<styleUrl>#261641</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3951797485353,9.814880371093693,0 124.3961868286133,9.816340446472168,0 124.4052963256837,9.827779769897576,0 124.4054412841799,9.831350326538148,0 124.4056396484376,9.840729713439996,0 124.4058074951172,9.845339775085451,0 124.3987579345705,9.850310325622671,0 124.3924026489258,9.847169876098638,0 124.3887634277343,9.844499588012699,0 124.3857803344727,9.842189788818473,0 124.3845672607422,9.841030120849668,0 124.3823089599609,9.838199615478628,0 124.3813781738281,9.835749626159668,0 124.3781433105469,9.832449913024906,0 124.3951797485353,9.814880371093693,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>San Carlos</name>
+		<styleUrl>#281585</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3661270141601,9.82470035552984,0 124.3781433105469,9.832449913024902,0 124.3710021972657,9.839010238647575,0 124.3669662475587,9.838890075683704,0 124.3567962646487,9.828829765319941,0 124.3661270141601,9.82470035552984,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>San Vicente</name>
+		<styleUrl>#286686</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3847579956055,9.801719665527283,0 124.3951797485353,9.814880371093698,0 124.3781433105469,9.832449913024902,0 124.3661270141601,9.82470035552984,0 124.3608932495117,9.81900024414068,0 124.3816299438478,9.806150436401428,0 124.3847579956055,9.801719665527283,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Poblacion</name>
+		<styleUrl>#276412</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3360519409181,9.822959899902401,0 124.3371276855469,9.823010444641056,0 124.3376235961914,9.823149681091364,0 124.3381881713867,9.823619842529299,0 124.347480773926,9.827449798584043,0 124.3479995727539,9.827179908752498,0 124.3484115600588,9.827980041504018,0 124.3492965698242,9.828929901123047,0 124.3500137329102,9.828550338745057,0 124.3507690429688,9.828109741210994,0 124.3514633178713,9.828450202941951,0 124.3514175415039,9.82940006256098,0 124.3511428833009,9.829739570617676,0 124.3514785766603,9.830450057983514,0 124.3514099121094,9.831089973449766,0 124.332962036133,9.845749855041618,0 124.3225479125977,9.835289955139269,0 124.3149719238281,9.830679893493592,0 124.3156967163086,9.830080032348686,0 124.3162231445313,9.829569816589411,0 124.3168334960938,9.829299926757868,0 124.3178176879883,9.829059600830188,0 124.3183670043945,9.82942962646484,0 124.3184432983398,9.83030986785894,0 124.3184814453126,9.830869674682619,0 124.3190002441406,9.831029891967715,0 124.3196868896484,9.830940246582037,0 124.3200302124024,9.830699920654352,0 124.320671081543,9.829879760742244,0 124.3206634521485,9.828709602356074,0 124.3201370239258,9.827989578247131,0 124.3205871582032,9.827309608459476,0 124.3212585449219,9.827460289001465,0 124.3221282958986,9.827369689941463,0 124.3225631713867,9.826689720153814,0 124.3227081298829,9.826370239257813,0 124.3236465454102,9.8263196945191,0 124.3244018554689,9.826910018920898,0 124.3262710571289,9.825209617614743,0 124.3272171020508,9.825830459594727,0 124.3281784057617,9.825989723205566,0 124.329116821289,9.826000213623164,0 124.3295135498047,9.826519966125545,0 124.3304061889649,9.826749801635801,0 124.3314971923829,9.826470375061094,0 124.3320083618167,9.825380325317496,0 124.3316497802736,9.824629783630369,0 124.3313598632813,9.823760032653922,0 124.331901550293,9.823410034179799,0 124.3323593139648,9.824110031127983,0 124.3327789306642,9.824130058288574,0 124.3334197998047,9.824099540710396,0 124.3338012695312,9.824640274047793,0 124.3333587646486,9.82474994659424,0 124.3336410522461,9.825340270996211,0 124.334213256836,9.825739860534721,0 124.3339767456056,9.826450347900392,0 124.3335037231445,9.827159881591907,0 124.3338470458985,9.827540397643984,0 124.334297180176,9.827589988708615,0 124.3348236083984,9.827489852905332,0 124.3351287841798,9.826999664306642,0 124.3351287841798,9.826180458068846,0 124.3352432250979,9.82559967041016,0 124.3362884521484,9.825590133667049,0 124.3367385864258,9.824859619140627,0 124.3363876342776,9.824230194091852,0 124.3360519409181,9.822959899902401,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Aurora</name>
+		<styleUrl>#226560</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3153381347656,9.810219764709528,0 124.3188934326173,9.814680099487303,0 124.3179397583009,9.817749977111761,0 124.3220977783204,9.825449943542484,0 124.3223571777344,9.826020240783693,0 124.3225631713867,9.82668972015381,0 124.3221282958986,9.827369689941461,0 124.3212585449219,9.827460289001465,0 124.3205871582032,9.827309608459476,0 124.3201370239258,9.827989578247131,0 124.3206634521485,9.828709602356069,0 124.320671081543,9.829879760742248,0 124.3200302124024,9.830699920654354,0 124.3196868896484,9.830940246582033,0 124.3190002441406,9.831029891967718,0 124.3184814453126,9.830869674682615,0 124.3184432983398,9.830309867858942,0 124.3183670043945,9.82942962646484,0 124.3178176879883,9.82905960083019,0 124.3168334960938,9.829299926757866,0 124.3162231445313,9.829569816589414,0 124.3156967163086,9.830080032348688,0 124.3149719238281,9.830679893493596,0 124.3158416748048,9.825909614562988,0 124.3150177001953,9.825940132141172,0 124.3139801025391,9.825599670410158,0 124.3132095336914,9.82584953308117,0 124.3130035400392,9.826189994811953,0 124.312599182129,9.826169967651419,0 124.3124237060548,9.826660156250114,0 124.3123474121094,9.827070236206053,0 124.3118972778321,9.826979637146049,0 124.311592102051,9.826780319213924,0 124.311622619629,9.826549530029416,0 124.3080978393555,9.814519882202204,0 124.3093032836916,9.814370155334474,0 124.3109664916992,9.81385993957525,0 124.3125228881836,9.812680244445918,0 124.3153381347656,9.810219764709528,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Bagacay</name>
+		<styleUrl>#226166</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3517990112304,9.793250083923452,0 124.3530273437501,9.793479919433706,0 124.3539962768556,9.794110298156799,0 124.3547973632812,9.794529914856071,0 124.3589172363282,9.805560111999627,0 124.3527374267578,9.815690040588379,0 124.3447036743164,9.812600135803166,0 124.3383865356445,9.793680191040099,0 124.3390274047852,9.794070243835506,0 124.3398666381837,9.793669700622505,0 124.3405303955078,9.793760299682672,0 124.3416366577149,9.794300079345764,0 124.3435287475586,9.794489860534785,0 124.3457107543946,9.79421997070324,0 124.3478927612306,9.794239997863775,0 124.3487091064453,9.794219970703239,0 124.3498229980469,9.793580055236815,0 124.3517990112304,9.793250083923452,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Bayong</name>
+		<styleUrl>#243385</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3447036743164,9.812600135803168,0 124.3527374267578,9.815690040588379,0 124.3608932495117,9.819000244140687,0 124.3661270141601,9.824700355529846,0 124.3567962646487,9.828829765319941,0 124.3518676757814,9.831040382385311,0 124.3514099121094,9.831089973449762,0 124.3514785766603,9.83045005798351,0 124.3511428833009,9.829739570617678,0 124.3514175415039,9.829400062560982,0 124.3514633178713,9.828450202941953,0 124.3507690429688,9.828109741210994,0 124.3500137329102,9.828550338745059,0 124.3492965698242,9.828929901123047,0 124.3484115600588,9.82798004150402,0 124.3479995727539,9.827179908752498,0 124.347480773926,9.827449798584041,0 124.3381881713867,9.823619842529293,0 124.3379592895509,9.812959671020621,0 124.3447036743164,9.812600135803168,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Cagawasan</name>
+		<styleUrl>#249462</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3142166137695,9.830149650573846,0 124.3143768310547,9.83036994934076,0 124.3149719238281,9.830679893493596,0 124.3225479125977,9.835289955139272,0 124.332962036133,9.845749855041619,0 124.3381729125978,9.850700378418081,0 124.3312530517579,9.859390258789118,0 124.3298263549805,9.859439849853516,0 124.3286209106446,9.859290122985783,0 124.327766418457,9.859259605407829,0 124.3266677856448,9.85935020446783,0 124.3257064819338,9.858839988708551,0 124.3249969482423,9.858229637146053,0 124.3245925903321,9.857749938964957,0 124.3239364624023,9.85708045959467,0 124.3235702514648,9.856960296630859,0 124.3233337402344,9.855879783630371,0 124.3232269287112,9.855270385742301,0 124.3228836059572,9.854269981384332,0 124.3228683471681,9.853819847106939,0 124.322479248047,9.853059768676706,0 124.3221511840821,9.852919578552301,0 124.3211135864258,9.852589607238773,0 124.3198928833008,9.852569580078178,0 124.318359375,9.852700233459473,0 124.3172607421875,9.852669715881291,0 124.3161773681643,9.852100372314514,0 124.3156967163086,9.851989746093809,0 124.3153076171875,9.852259635925353,0 124.3147888183594,9.852649688720762,0 124.3135833740234,9.85210037231451,0 124.3125228881836,9.851460456848143,0 124.3123092651367,9.851440429687614,0 124.3115768432617,9.851429939269963,0 124.3105010986329,9.851989746093809,0 124.3096008300781,9.852109909057679,0 124.3087997436524,9.851499557495117,0 124.3081436157227,9.850560188293512,0 124.3077163696289,9.849720001220705,0 124.3076095581056,9.849120140075735,0 124.3084487915039,9.848460197448846,0 124.3089523315431,9.848050117492678,0 124.3087921142579,9.84753036499035,0 124.3079376220703,9.846779823303228,0 124.3073577880859,9.845939636230588,0 124.3068389892579,9.845170021057241,0 124.3067626953125,9.8440198898316,0 124.3070220947268,9.843489646911616,0 124.3076400756837,9.843379974365181,0 124.3085784912111,9.843359947204648,0 124.3096618652344,9.842720031738228,0 124.3099517822267,9.842129707336429,0 124.3096466064453,9.84105968475353,0 124.3093490600587,9.840609550476129,0 124.3085784912111,9.839859962463496,0 124.308120727539,9.839590072631951,0 124.3076629638673,9.839529991149959,0 124.3061828613281,9.839480400085506,0 124.3055572509767,9.83909988403326,0 124.3053588867189,9.838439941406309,0 124.3055572509767,9.837100028991699,0 124.3064422607424,9.836669921875005,0 124.3072204589845,9.836569786071895,0 124.3081436157227,9.837100028991696,0 124.3091430664064,9.837430000305229,0 124.3098068237305,9.837349891662711,0 124.3102188110352,9.836990356445254,0 124.3102111816407,9.836640357971136,0 124.3099288940431,9.83627033233649,0 124.3095779418945,9.836330413818299,0 124.3089294433596,9.835789680480902,0 124.3086471557617,9.835020065307731,0 124.3087921142579,9.833459854125977,0 124.3096237182617,9.832289695739803,0 124.3104934692384,9.831649780273382,0 124.3114013671877,9.831159591674862,0 124.3121871948243,9.830949783325138,0 124.3129119873047,9.830869674682617,0 124.3134307861328,9.830880165100211,0 124.3140716552737,9.83067035675049,0 124.3142166137695,9.830149650573846,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Del Pilar</name>
+		<styleUrl>#256419</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3080978393555,9.814519882202205,0 124.311622619629,9.826549530029419,0 124.311592102051,9.826780319213922,0 124.3118972778321,9.826979637146056,0 124.3123474121094,9.827070236206053,0 124.3124237060548,9.826660156250115,0 124.312599182129,9.826169967651422,0 124.3130035400392,9.82618999481195,0 124.3132095336914,9.825849533081167,0 124.3139801025391,9.82559967041016,0 124.3150177001953,9.825940132141168,0 124.3158416748048,9.82590961456299,0 124.3149719238281,9.830679893493601,0 124.3143768310546,9.830369949340762,0 124.3142166137695,9.830149650573848,0 124.3140716552737,9.830670356750488,0 124.3134307861328,9.830880165100215,0 124.3129119873047,9.830869674682614,0 124.3121871948243,9.830949783325142,0 124.3114013671877,9.83115959167486,0 124.3104934692384,9.831649780273382,0 124.3036193847657,9.833519935607967,0 124.3036727905273,9.832280158996639,0 124.3036422729493,9.831399917602598,0 124.3031463623047,9.830800056457635,0 124.300720214844,9.830590248107908,0 124.3000030517579,9.830490112304805,0 124.2994079589845,9.829819679260257,0 124.2989273071289,9.829099655151479,0 124.2980728149415,9.828410148620661,0 124.2968063354492,9.827879905700691,0 124.2963867187501,9.827440261840881,0 124.2963027954102,9.821430206298944,0 124.296356201172,9.818869590759281,0 124.2964935302734,9.81777000427252,0 124.2974166870117,9.817110061645561,0 124.2998123168946,9.816120147705021,0 124.3021087646486,9.81497955322271,0 124.3035736083985,9.814789772033746,0 124.304328918457,9.81468009948731,0 124.3056869506838,9.814640045166016,0 124.3063278198243,9.814620018005483,0 124.3080978393555,9.814519882202205,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Ilaud</name>
+		<styleUrl>#261960</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3383865356445,9.793680191040096,0 124.3447036743164,9.812600135803164,0 124.3379592895509,9.812959671020618,0 124.3278198242188,9.813269615173446,0 124.3286209106446,9.80663013458252,0 124.3253173828125,9.798649787902828,0 124.327522277832,9.796569824218695,0 124.3282928466797,9.796589851379448,0 124.3285064697266,9.797129631042536,0 124.3285980224611,9.797459602355959,0 124.3290710449219,9.79775047302252,0 124.3295898437501,9.797530174255369,0 124.3298721313477,9.796919822692814,0 124.3300170898438,9.796139717102049,0 124.3304214477539,9.795720100402772,0 124.3308792114259,9.796070098877063,0 124.3315734863281,9.796139717102049,0 124.3324279785158,9.795700073242244,0 124.3328170776368,9.795379638671985,0 124.3329467773437,9.794449806213487,0 124.3335266113284,9.794219970703235,0 124.3339233398439,9.794569969177303,0 124.3343734741211,9.794919967651428,0 124.334930419922,9.794679641723746,0 124.3355331420899,9.794730186462457,0 124.3362197875978,9.794050216674806,0 124.3366470336915,9.794440269470154,0 124.3372268676759,9.794650077819876,0 124.3379669189454,9.794050216674805,0 124.3383865356445,9.793680191040096,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Lumbay</name>
+		<styleUrl>#266994</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3379592895509,9.81295967102062,0 124.3381881713867,9.823619842529295,0 124.3376235961914,9.823149681091364,0 124.3371276855469,9.823010444641056,0 124.3360519409181,9.822959899902401,0 124.3363876342776,9.824230194091852,0 124.3367385864258,9.824859619140625,0 124.3362884521484,9.825590133667051,0 124.3352432250979,9.825599670410158,0 124.3351287841798,9.826180458068844,0 124.3351287841798,9.826999664306646,0 124.3348236083984,9.827489852905332,0 124.334297180176,9.827589988708606,0 124.3338470458985,9.827540397643984,0 124.3335037231445,9.827159881591909,0 124.3339767456056,9.826450347900392,0 124.334213256836,9.825739860534725,0 124.3336410522461,9.825340270996207,0 124.3333587646486,9.824749946594244,0 124.3338012695312,9.824640274047795,0 124.3334197998047,9.824099540710392,0 124.3327789306642,9.824130058288576,0 124.3323593139648,9.824110031127987,0 124.331901550293,9.823410034179799,0 124.3313598632813,9.823760032653922,0 124.3316497802736,9.824629783630371,0 124.3320083618167,9.825380325317496,0 124.3314971923829,9.826470375061094,0 124.3304061889649,9.826749801635801,0 124.3295135498047,9.826519966125545,0 124.329116821289,9.826000213623168,0 124.3281784057617,9.825989723205566,0 124.3272171020508,9.825830459594723,0 124.3262710571289,9.825209617614746,0 124.3244018554689,9.8269100189209,0 124.3236465454102,9.8263196945191,0 124.3227081298829,9.826370239257813,0 124.3225631713867,9.826689720153816,0 124.3223571777344,9.826020240783697,0 124.3220977783204,9.825449943542484,0 124.3222732543948,9.825119972229059,0 124.3278198242188,9.813269615173454,0 124.3379592895509,9.81295967102062,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Pamacsalan</name>
+		<styleUrl>#273613</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3253173828125,9.798649787902832,0 124.3286209106446,9.806630134582523,0 124.3278198242188,9.813269615173454,0 124.3222732543948,9.825119972229063,0 124.3220977783204,9.825449943542482,0 124.3179397583009,9.817749977111763,0 124.3188934326173,9.814680099487306,0 124.3153381347656,9.810219764709529,0 124.3194808959962,9.805979728698674,0 124.3212280273438,9.803469657898065,0 124.3253173828125,9.798649787902832,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Rizal</name>
+		<styleUrl>#279910</styleUrl>
+		<ExtendedData>
+			<Data name="Language">
+				<value>Cebuano</value>
+			</Data>
+			<Data name="Type">
+				<value>Barangay</value>
+			</Data>
+			<Data name="formattedDate">
+				<value>Last updated on Wednesday, August 25, 2021</value>
+			</Data>
+			<Data name="borderNorth">
+			</Data>
+			<Data name="borderEast">
+			</Data>
+			<Data name="borderSouth">
+			</Data>
+			<Data name="borderWest">
+			</Data>
+		</ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						124.3104934692384,9.831649780273381,0 124.3096237182617,9.832289695739803,0 124.3087921142579,9.833459854125978,0 124.3086471557617,9.835020065307729,0 124.3089294433596,9.835789680480904,0 124.3095779418945,9.836330413818297,0 124.3099288940431,9.836270332336481,0 124.3102111816407,9.836640357971135,0 124.3102188110352,9.836990356445254,0 124.3098068237305,9.83734989166271,0 124.3091430664064,9.837430000305234,0 124.3081436157227,9.837100028991696,0 124.3072204589845,9.836569786071893,0 124.3064422607424,9.836669921875,0 124.3055572509767,9.837100028991692,0 124.3053588867189,9.838439941406305,0 124.3055572509767,9.839099884033256,0 124.3061828613281,9.839480400085504,0 124.3076629638673,9.839529991149957,0 124.308120727539,9.839590072631951,0 124.3085784912111,9.839859962463493,0 124.3093490600587,9.840609550476128,0 124.3096466064453,9.84105968475353,0 124.3099517822267,9.842129707336429,0 124.3096618652344,9.842720031738221,0 124.3085784912111,9.843359947204645,0 124.3076400756837,9.843379974365179,0 124.3070220947268,9.843489646911621,0 124.3067626953125,9.844019889831598,0 124.3068389892579,9.845170021057241,0 124.307357788086,9.845939636230584,0 124.3079376220703,9.846779823303223,0 124.3087921142579,9.847530364990348,0 124.3089523315431,9.848050117492679,0 124.3084487915039,9.848460197448839,0 124.3076095581056,9.849120140075737,0 124.3077163696289,9.8497200012207,0 124.3081436157227,9.850560188293509,0 124.3087997436524,9.85149955749511,0 124.3096008300781,9.852109909057674,0 124.3105010986329,9.851989746093807,0 124.3115768432617,9.851429939269963,0 124.3123092651367,9.851440429687614,0 124.3125228881836,9.851460456848143,0 124.3135833740234,9.85210037231451,0 124.3147888183594,9.85264968872076,0 124.3152236938479,9.853159904479979,0 124.3154830932618,9.853619575500545,0 124.3155822753906,9.854399681091309,0 124.3155670166016,9.854860305786186,0 124.3152236938479,9.855420112609805,0 124.315299987793,9.855569839477544,0 124.3157577514648,9.856129646301325,0 124.3160324096681,9.856599807739313,0 124.3159637451172,9.857419967651365,0 124.3155670166016,9.857899665832461,0 124.3146591186525,9.8581800460816,0 124.3138732910156,9.859310150146543,0 124.3141403198243,9.860569953918398,0 124.3146591186525,9.861109733581486,0 124.3152770996095,9.861599922180172,0 124.3163223266602,9.862520217895563,0 124.3170394897461,9.863269805908201,0 124.3177490234376,9.864520072937129,0 124.3177337646486,9.865139961242786,0 124.3167724609376,9.866009712219293,0 124.316276550293,9.86590003967285,0 124.3157119750976,9.865539550781303,0 124.31494140625,9.864999771118219,0 124.3140869140626,9.864970207214355,0 124.3137207031251,9.865099906921332,0 124.312957763672,9.865409851074164,0 124.3118972778321,9.864850044250547,0 124.3113098144531,9.86487960815435,0 124.3109283447266,9.86565971374517,0 124.3109664916992,9.866439819335938,0 124.3109817504883,9.8677797317506,0 124.3110427856446,9.868499755859371,0 124.3109130859375,9.869250297546506,0 124.3101272583009,9.869919776916563,0 124.3093490600587,9.869839668273981,0 124.3088684082031,9.869589805602967,0 124.3083267211914,9.869029998779354,0 124.3076400756837,9.868670463562065,0 124.3074493408204,9.869529724121154,0 124.2988281250001,9.858019828796499,0 124.3067169189453,9.846220016479549,0 124.3065490722656,9.845720291137752,0 124.3052062988281,9.844420433044377,0 124.3044281005859,9.843660354614311,0 124.3035964965822,9.843529701232912,0 124.3033294677734,9.842889785766655,0 124.303436279297,9.841779708862301,0 124.3031463623047,9.841079711914116,0 124.302963256836,9.840220451355032,0 124.3025207519531,9.83969020843506,0 124.3024063110351,9.839189529418945,0 124.3026962280274,9.838330268859867,0 124.3018264770508,9.838199615478631,0 124.3021087646486,9.837189674377548,0 124.3021774291992,9.836130142211912,0 124.3017425537111,9.835720062255977,0 124.3017807006836,9.835370063781852,0 124.3027725219727,9.834549903869574,0 124.3031005859375,9.834259986877496,0 124.3036193847657,9.833519935607963,0 124.3104934692384,9.831649780273381,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark>
+		<name>Kingdom Hall</name>
+		<LookAt>
+			<longitude>124.3368805209232</longitude>
+			<latitude>9.840130093220187</latitude>
+			<altitude>0</altitude>
+			<heading>41.16946348419039</heading>
+			<tilt>10.16432733790997</tilt>
+			<range>140.2990831474818</range>
+			<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+		</LookAt>
+		<styleUrl>#m_ylw-pushpin</styleUrl>
+		<Point>
+			<gx:drawOrder>1</gx:drawOrder>
+			<coordinates>124.3365928344303,9.8403652844459,0</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>
