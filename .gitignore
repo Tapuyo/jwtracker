@@ -4,3 +4,10 @@
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Generated from env vars at build time (see web/scripts/generate-config.js)
+# — not committed, since it holds the actual per-environment config values.
+web/js/config.js
+
+# Local env vars for the web dashboard (copy web/.env.example -> web/.env).
+web/.env
